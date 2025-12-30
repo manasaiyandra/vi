@@ -1,0 +1,7 @@
+{
+  "name": "Pharmix - Indian Medical Store Inventory",
+  "description": "A comprehensive, GST-compliant inventory management system for Indian offline medical stores, featuring expiry alerts, prescription tracking, and role-based access.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
